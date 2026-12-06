@@ -6,6 +6,30 @@
 <description>...la culminación de un fin es el comienzo de una realidad.</description>
 
             <item>
+            <title>Blog – Hackaday: Fixing a Memory Bug in Linux, for Faster Networking</title>
+            <link>https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/</link>
+            <description>Fixing a Memory Bug in Linux, for Faster Networking</description>
+            <pubDate>Sun Dec  6 06:00:00 2026</pubDate>
+            </item>
+            <item>
+            <title>Blog – Hackaday: Flying an RC Plane Controlled by an Old Smartphone Mainboard</title>
+            <link>https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/</link>
+            <description>Flying an RC Plane Controlled by an Old Smartphone Mainboard</description>
+            <pubDate>Sun Dec  6 03:00:00 2026</pubDate>
+            </item>
+            <item>
+            <title>Hardware libre: Guía Completa sobre el Router de Control Numérico Computarizado CNC</title>
+            <link>https://www.hwlibre.com/guia-completa-sobre-el-router-de-control-numerico-computarizado-cnc/</link>
+            <description>Guía Completa sobre el Router de Control Numérico Computarizado CNC</description>
+            <pubDate>Sun Dec  6 00:42:33 2026</pubDate>
+            </item>
+            <item>
+            <title>Blog – Hackaday: You Need Nitrous Oxide, But All You Have Is Urine</title>
+            <link>https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/</link>
+            <description>You Need Nitrous Oxide, But All You Have Is Urine</description>
+            <pubDate>Sun Dec  6 00:00:00 2026</pubDate>
+            </item>
+            <item>
             <title>Blog – Hackaday: Homemade Turbopump Keeps Itself from Melting</title>
             <link>https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/</link>
             <description>Homemade Turbopump Keeps Itself from Melting</description>
@@ -36,9 +60,9 @@
             <pubDate>Sat Dec  5 19:26:58 2026</pubDate>
             </item>
             <item>
-            <title>Xataka: Hace 2.500 años, alguien enterró 20 lingotes de hierro junto al Rin. Ahora sabemos de dónde venían</title>
-            <link>https://www.xataka.com/magnet/hace-2-500-anos-alguien-enterro-20-lingotes-hierro-al-rin-ahora-sabemos-donde-venian</link>
-            <description>Hace 2.500 años, alguien enterró 20 lingotes de hierro junto al Rin. Ahora sabemos de dónde venían</description>
+            <title>Vitónica: No tires las cáscaras de pistacho, son un tesoro para tus plantas: cómo usarlas para controlar plagas y enriquecer la tierra</title>
+            <link>https://www.vitonica.com/wellness/no-tires-cascaras-pistacho-tesoro-para-tus-plantas-como-usarlas-para-controlar-plagas-enriquecer-tierra</link>
+            <description>No tires las cáscaras de pistacho, son un tesoro para tus plantas: cómo usarlas para controlar plagas y enriquecer la tierra</description>
             <pubDate>Sat Dec  5 19:00:22 2026</pubDate>
             </item>
             <item>
@@ -46,29 +70,5 @@
             <link>https://www.genbeta.com/actualidad/rami-malek-actor-hay-algo-espanoles-que-me-atrae-muchisimo-digo-serio-a-veces-pienso-que-estoy-viviendo-lugar-equivocado</link>
             <description>Rami Malek, actor: "Hay algo en los españoles que me atrae muchísimo y lo digo en serio. A veces pienso que estoy viviendo en el lugar equivocado"</description>
             <pubDate>Sat Dec  5 19:00:22 2026</pubDate>
-            </item>
-            <item>
-            <title>Vitónica: No tires las cáscaras de pistacho, son un tesoro para tus plantas: cómo usarlas para controlar plagas y enriquecer la tierra</title>
-            <link>https://www.vitonica.com/wellness/no-tires-cascaras-pistacho-tesoro-para-tus-plantas-como-usarlas-para-controlar-plagas-enriquecer-tierra</link>
-            <description>No tires las cáscaras de pistacho, son un tesoro para tus plantas: cómo usarlas para controlar plagas y enriquecer la tierra</description>
-            <pubDate>Sat Dec  5 19:00:22 2026</pubDate>
-            </item>
-            <item>
-            <title>ADSLZone: noticias y tutoriales sobre tecnología, internet y operadores de fibra y móvil: Si tienes Movistar y no escuchas nada durante las llamadas, prueba esta solución</title>
-            <link>https://www.adslzone.net/noticias/operadores/movistar-volte-llamadas-sin-audio-solucion/</link>
-            <description>Si tienes Movistar y no escuchas nada durante las llamadas, prueba esta solución</description>
-            <pubDate>Sat Dec  5 18:57:05 2026</pubDate>
-            </item>
-            <item>
-            <title>El condón roto de GNU: Lanzamiento Ubuntu Touch 24.04-1.5</title>
-            <link>https://elcondonrotodegnu.wordpress.com/2026/12/05/lanzamiento-ubuntu-touch-24-04-1-5/</link>
-            <description>Lanzamiento Ubuntu Touch 24.04-1.5</description>
-            <pubDate>Sat Dec  5 18:31:35 2026</pubDate>
-            </item>
-            <item>
-            <title>El Blog Salmón: Los fontaneros expertos coinciden sobre la situación en España: "Antes cambiar la ducha salía por 800 euros, ahora pasa de 1.900"</title>
-            <link>https://www.elblogsalmon.com/vivienda/fontaneros-expertos-coinciden-situacion-espana-antes-cambiar-ducha-salia-800-euros-ahora-pasa-1-900</link>
-            <description>Los fontaneros expertos coinciden sobre la situación en España: "Antes cambiar la ducha salía por 800 euros, ahora pasa de 1.900"</description>
-            <pubDate>Sat Dec  5 18:30:21 2026</pubDate>
             </item></channel>
 </rss>
