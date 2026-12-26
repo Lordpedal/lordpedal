@@ -6,6 +6,54 @@
 <description>...la culminación de un fin es el comienzo de una realidad.</description>
 
             <item>
+            <title>The Hacker News: WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</title>
+            <link>https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</link>
+            <description>WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</description>
+            <pubDate>Sat Dec 26 06:46:11 2026</pubDate>
+            </item>
+            <item>
+            <title>Hardware libre: Indra y Amper se alían para el escudo antidrones de Defensa: programa de 1.450 millones</title>
+            <link>https://www.hwlibre.com/indra-y-amper-se-alian-para-el-escudo-antidrones-de-defensa-programa-de-1-450-millones/</link>
+            <description>Indra y Amper se alían para el escudo antidrones de Defensa: programa de 1.450 millones</description>
+            <pubDate>Sat Dec 26 06:17:37 2026</pubDate>
+            </item>
+            <item>
+            <title>Ubunlog: Guía completa de configuración de Lubuntu</title>
+            <link>https://ubunlog.com/guia-completa-de-configuracion-de-lubuntu/</link>
+            <description>Guía completa de configuración de Lubuntu</description>
+            <pubDate>Sat Dec 26 06:03:19 2026</pubDate>
+            </item>
+            <item>
+            <title>Blog – Hackaday: Sunset Vibes with a Camper Van Night Light</title>
+            <link>https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/</link>
+            <description>Sunset Vibes with a Camper Van Night Light</description>
+            <pubDate>Sat Dec 26 06:00:00 2026</pubDate>
+            </item>
+            <item>
+            <title>Desde Linux: oneDNN 3.15 convierte RISC-V en soporte de producción</title>
+            <link>https://blog.desdelinux.net/onednn-3-15-convierte-risc-v-en-soporte-de-produccion/</link>
+            <description>oneDNN 3.15 convierte RISC-V en soporte de producción</description>
+            <pubDate>Sat Dec 26 04:36:47 2026</pubDate>
+            </item>
+            <item>
+            <title>Ubuntu Buzz !: Coreboot 26.12 Adds AMD Dual-Socket and Ampere ARM Support</title>
+            <link>http://www.ubuntubuzz.com/2026/12/coreboot-2612-adds-amd-dual-socket-and.html</link>
+            <description>Coreboot 26.12 Adds AMD Dual-Socket and Ampere ARM Support</description>
+            <pubDate>Sat Dec 26 04:33:38 2026</pubDate>
+            </item>
+            <item>
+            <title>Blog – Hackaday: WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need</title>
+            <link>https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/</link>
+            <description>WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need</description>
+            <pubDate>Sat Dec 26 03:00:00 2026</pubDate>
+            </item>
+            <item>
+            <title>Blog – Hackaday: ESP8266 DNS Blocker Makes a Hash of Ads</title>
+            <link>https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/</link>
+            <description>ESP8266 DNS Blocker Makes a Hash of Ads</description>
+            <pubDate>Sat Dec 26 00:00:00 2026</pubDate>
+            </item>
+            <item>
             <title>The Hacker News: INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</title>
             <link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
             <description>INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</description>
@@ -22,53 +70,5 @@
             <link>https://blog.adafruit.com/2026/12/25/build-some-circuit-playground-christmas-trees/</link>
             <description>Build Some Circuit Playground Christmas Trees</description>
             <pubDate>Fri Dec 25 21:00:44 2026</pubDate>
-            </item>
-            <item>
-            <title>Blog – Hackaday: It’s a Christmas E-ink Bauble Miracle!</title>
-            <link>https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/</link>
-            <description>It’s a Christmas E-ink Bauble Miracle!</description>
-            <pubDate>Fri Dec 25 21:00:07 2026</pubDate>
-            </item>
-            <item>
-            <title>Ubunlog: Guía completa para instalar Lubuntu en tu PC</title>
-            <link>https://ubunlog.com/guia-completa-para-instalar-lubuntu-en-tu-pc/</link>
-            <description>Guía completa para instalar Lubuntu en tu PC</description>
-            <pubDate>Fri Dec 25 20:50:33 2026</pubDate>
-            </item>
-            <item>
-            <title>Desde Linux: Rendimiento de CachyOS: Optimización Extrema en Linux</title>
-            <link>https://blog.desdelinux.net/rendimiento-de-cachyos-optimizacion-extrema-en-linux/</link>
-            <description>Rendimiento de CachyOS: Optimización Extrema en Linux</description>
-            <pubDate>Fri Dec 25 20:31:25 2026</pubDate>
-            </item>
-            <item>
-            <title>El Blog Salmón: Andrea, dueña de una cafetería: “Me dijeron que esperara ganancias en un año, pero recuperé la inversión en un mes”</title>
-            <link>https://www.elblogsalmon.com/protagonistas/andrea-duena-cafeteria-me-dijeron-que-esperara-ganancias-ano-recupere-inversion-mes</link>
-            <description>Andrea, dueña de una cafetería: “Me dijeron que esperara ganancias en un año, pero recuperé la inversión en un mes”</description>
-            <pubDate>Fri Dec 25 19:00:27 2026</pubDate>
-            </item>
-            <item>
-            <title>Xataka: Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la "abuelidad"</title>
-            <link>https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad</link>
-            <description>Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la "abuelidad"</description>
-            <pubDate>Fri Dec 25 19:00:26 2026</pubDate>
-            </item>
-            <item>
-            <title>ADSLZone: noticias y tutoriales sobre tecnología, internet y operadores de fibra y móvil: Cuando aparece la luz roja en tu router de O2, reiniciarlo no es suficiente: “15 segundos hasta que todas las luces se apaguen”</title>
-            <link>https://www.adslzone.net/noticias/operadores/o2-luz-roja-router-reset-15-segundos/</link>
-            <description>Cuando aparece la luz roja en tu router de O2, reiniciarlo no es suficiente: “15 segundos hasta que todas las luces se apaguen”</description>
-            <pubDate>Fri Dec 25 18:57:13 2026</pubDate>
-            </item>
-            <item>
-            <title>Genbeta: Calculan cuánto cuesta poner la calefacción cinco horas al día: diferencia de casi 100 euros según el sistema utilizado</title>
-            <link>https://www.genbeta.com/vivienda/calculan-cuanto-cuesta-poner-calefaccion-cinco-horas-al-dia-diferencia-casi-100-euros-sistema-utilizado</link>
-            <description>Calculan cuánto cuesta poner la calefacción cinco horas al día: diferencia de casi 100 euros según el sistema utilizado</description>
-            <pubDate>Fri Dec 25 18:30:32 2026</pubDate>
-            </item>
-            <item>
-            <title>The Hacker News: Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
-            <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
-            <description>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</description>
-            <pubDate>Fri Dec 25 18:28:52 2026</pubDate>
             </item></channel>
 </rss>
