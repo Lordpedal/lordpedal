@@ -6,6 +6,42 @@
 <description>...la culminación de un fin es el comienzo de una realidad.</description>
 
             <item>
+            <title>Blog – Hackaday: Portable 64 is Getting Real Hardware</title>
+            <link>https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/</link>
+            <description>Portable 64 is Getting Real Hardware</description>
+            <pubDate>Sun Dec 27 06:00:29 2026</pubDate>
+            </item>
+            <item>
+            <title>Desde Linux: zRAM vs zswap: Guía Completa para Optimizar la Memoria en Linux</title>
+            <link>https://blog.desdelinux.net/zram-vs-zswap-guia-completa-para-optimizar-la-memoria-en-linux/</link>
+            <description>zRAM vs zswap: Guía Completa para Optimizar la Memoria en Linux</description>
+            <pubDate>Sun Dec 27 04:51:23 2026</pubDate>
+            </item>
+            <item>
+            <title>Ubuntu Buzz !: Cloudsmith Launches AI Skill Registry for Agent Governance</title>
+            <link>http://www.ubuntubuzz.com/2026/12/cloudsmith-launches-ai-skill-registry.html</link>
+            <description>Cloudsmith Launches AI Skill Registry for Agent Governance</description>
+            <pubDate>Sun Dec 27 04:35:57 2026</pubDate>
+            </item>
+            <item>
+            <title>Blog – Hackaday: Almighty Magnet Leads The Field</title>
+            <link>https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/</link>
+            <description>Almighty Magnet Leads The Field</description>
+            <pubDate>Sun Dec 27 03:00:41 2026</pubDate>
+            </item>
+            <item>
+            <title>Blog – Hackaday: Vape breathes New Life as Metronome</title>
+            <link>https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/</link>
+            <description>Vape breathes New Life as Metronome</description>
+            <pubDate>Sun Dec 27 00:00:23 2026</pubDate>
+            </item>
+            <item>
+            <title>Ubunlog: Guía completa sobre la gestión de usuarios y grupos en sistemas operativos</title>
+            <link>https://ubunlog.com/guia-completa-sobre-la-gestion-de-usuarios-y-grupos-en-sistemas-operativos/</link>
+            <description>Guía completa sobre la gestión de usuarios y grupos en sistemas operativos</description>
+            <pubDate>Sat Dec 26 22:18:52 2026</pubDate>
+            </item>
+            <item>
             <title>El condón roto de GNU: Lanzamiento Ubuntu Touch 24.04-2.3</title>
             <link>https://elcondonrotodegnu.wordpress.com/2026/12/26/lanzamiento-ubuntu-touch-24-04-2-3/</link>
             <description>Lanzamiento Ubuntu Touch 24.04-2.3</description>
@@ -34,41 +70,5 @@
             <link>https://nksistemas.com/anthropic-actualiza-su-oss-scanner-mas-de-21-000-vulnerabilidades-corregidas-en-codigo-abierto/</link>
             <description>Anthropic actualiza su OSS Scanner: Más de 21.000 vulnerabilidades corregidas en código abierto</description>
             <pubDate>Sat Dec 26 20:57:30 2026</pubDate>
-            </item>
-            <item>
-            <title>Desde Linux: Guía completa sobre NUMA en Linux: Optimización y Gestión de Memoria</title>
-            <link>https://blog.desdelinux.net/guia-completa-sobre-numa-en-linux-optimizacion-y-gestion-de-memoria/</link>
-            <description>Guía completa sobre NUMA en Linux: Optimización y Gestión de Memoria</description>
-            <pubDate>Sat Dec 26 20:44:51 2026</pubDate>
-            </item>
-            <item>
-            <title>Xataka: En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo</title>
-            <link>https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo</link>
-            <description>En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo</description>
-            <pubDate>Sat Dec 26 20:00:28 2026</pubDate>
-            </item>
-            <item>
-            <title>Genbeta: El vigués Antonio del Campo (23 años) de suspender cinco asignaturas a sacar todo dieces en FP: “Un profesor me dijo que solo valía para trabajar en la lonja”</title>
-            <link>https://www.genbeta.com/protagonista/vigues-antonio-campo-23-anos-suspender-cinco-asignaturas-a-sacar-todo-dieces-fp-profesor-me-dijo-que-solo-valia-para-trabajar-lonja</link>
-            <description>El vigués Antonio del Campo (23 años) de suspender cinco asignaturas a sacar todo dieces en FP: “Un profesor me dijo que solo valía para trabajar en la lonja”</description>
-            <pubDate>Sat Dec 26 19:00:29 2026</pubDate>
-            </item>
-            <item>
-            <title>Xataka: Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría</title>
-            <link>https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria</link>
-            <description>Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría</description>
-            <pubDate>Sat Dec 26 19:00:29 2026</pubDate>
-            </item>
-            <item>
-            <title>El Blog Salmón: La paradoja de la construcción en Catalunya: faltan 100.000 trabajadores, pero el 20 % de las plazas de formación se queda sin cubrir</title>
-            <link>https://www.elblogsalmon.com/mundo-laboral/paradoja-construccion-catalunya-faltan-100-000-trabajadores-20-plazas-formacion-se-queda-cubrir</link>
-            <description>La paradoja de la construcción en Catalunya: faltan 100.000 trabajadores, pero el 20 % de las plazas de formación se queda sin cubrir</description>
-            <pubDate>Sat Dec 26 19:00:29 2026</pubDate>
-            </item>
-            <item>
-            <title>ADSLZone: noticias y tutoriales sobre tecnología, internet y operadores de fibra y móvil: Digi cobra 60 € por instalar su router con WiFi 7, pero hay una excepción para conseguir que la visita del técnico sea gratis</title>
-            <link>https://www.adslzone.net/noticias/operadores/digi-router-wifi7-instalacion-tecnico-gratis/</link>
-            <description>Digi cobra 60 € por instalar su router con WiFi 7, pero hay una excepción para conseguir que la visita del técnico sea gratis</description>
-            <pubDate>Sat Dec 26 18:57:16 2026</pubDate>
             </item></channel>
 </rss>
